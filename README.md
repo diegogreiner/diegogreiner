@@ -41,8 +41,6 @@ Olá! Sou Diego Greiner, Desenvolvedor Full Stack Pleno com quase 3 anos de expe
 
 ### 📊 Estatísticas
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=diegogreiner&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&locale=pt-br)](https://github.com/diegogreiner)
-
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=diegogreiner&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9)](https://github.com/diegogreiner)
 
 ---
