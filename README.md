@@ -50,6 +50,6 @@ Olá! Sou Diego Greiner, Desenvolvedor Full Stack Pleno com quase 3 anos de expe
 ### 🌎 Sobre mim
 
 📍 Cachoeirinha, RS – Brasil
-🎓 Tecnólogo em Análise e Desenvolvimento de Sistemas — CESUCA (2020–2023)
-💼 Atualmente na Codie Digital, atuando na concepção, desenvolvimento e deploy de aplicações full stack
-🗣️ Português (nativo) · Inglês (leitura técnica) · Espanhol (básico)
+<br>🎓 Tecnólogo em Análise e Desenvolvimento de Sistemas — CESUCA (2020–2023)
+<br>💼 Atualmente na Codie Digital, atuando na concepção, desenvolvimento e deploy de aplicações full stack
+<br>🗣️ Português (nativo) · Inglês (leitura técnica) · Espanhol (básico)
