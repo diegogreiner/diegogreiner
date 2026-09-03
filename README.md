@@ -1,6 +1,6 @@
 # 👨🏻‍💻 Diego Greiner
 
-**`Desenvolvedor Full Stack | React · Next.js · Node.js · ASP.NET Core`**
+**`Desenvolvedor Full Stack | React, Next.js, JavaScript, TypeScript | Node.js, NestJS | C# / .NET`**
 
 Olá! Sou Diego Greiner, Desenvolvedor Full Stack Pleno com quase 3 anos de experiência no desenvolvimento e manutenção de aplicações web de médio e grande porte. Trabalho com **React, Next.js e TypeScript** no front-end e **Node.js, NestJS e ASP.NET Core** no back-end, construindo landing pages, e-commerces, sistemas corporativos, painéis administrativos e plataformas SaaS — sempre com foco em performance, SEO técnico, acessibilidade (WCAG) e escalabilidade.
 
